@@ -5,3 +5,4 @@ Welcome to TimeHive! a brand new cutting edge interactive social media app that 
 # Vision 
 
 Our vision regarding TimeHive was to create a social interaction platform that promotes quality user interaction ,an atmosphere of positivity and meaningful connection between users.
+![Logo](https://user-images.githubusercontent.com/106334873/233950233-ed971af8-5366-481c-b5d2-9601948dd214.jpg)
