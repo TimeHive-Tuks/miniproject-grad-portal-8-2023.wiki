@@ -6,5 +6,18 @@ Welcome to TimeHive! a brand new cutting edge interactive social media app that 
 
 Our vision regarding TimeHive was to create a social interaction platform that promotes quality user interaction ,an atmosphere of positivity and meaningful connection between users.
 
+# Technologies used 
 
-![Logo](https://user-images.githubusercontent.com/106334873/233951111-4f2715b4-7962-4d1e-ab6e-ab0978785f58.jpg)
+* Typescript
+* Firebase
+* Angular
+* Git
+* CQRS(NestJS)
+* Ionic
+* Nrwl
+
+
+
+
+
+
