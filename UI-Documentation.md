@@ -23,27 +23,34 @@ Design 2:
 
 # App Name 
 
-We experimented with alot of different app names here are some of the names that were considered 
-
+We experimented with alot of different app names here are some of the names that were considered:
+* Honey
+* HiveMind
+* TimeHive
+* CampusChrono
 
 The app name that we chose is TimeHive as we felt like it has a nice flow to the name , in addition we felt like it represented the atmosphere and usability of our app well.
 
 # Logo ideas 
 
 Below are the logos that were created for our app
-{
 
-}
+
+![image](https://user-images.githubusercontent.com/106334873/234549292-c6c1ddb6-0062-46a4-b3b9-257cf8cd9d77.png)
+
 The final logo that we chose is...
+
+
+![image](https://user-images.githubusercontent.com/106334873/234549765-909a94e6-0ff1-49f0-b4e8-d3725bffcf25.png)
 
 # The Colour scheme 
 
-The colour schemes that we were torn between are the follows
-{
+The colour schemes that we were torn between are the following
 
-}
-The final colour scheme that we chose is 
+![image](https://user-images.githubusercontent.com/106334873/234552471-557c94df-09e8-45dd-a131-7916bf352100.png)
 
+![image](https://user-images.githubusercontent.com/106334873/234552584-b2eccc65-e606-4354-b58d-2da1b59ce3ef.png)
 
+The final colour scheme we chose was the first one shown above
 
 We came to our conclusion about relevant design choices by having a group discussion and a group decision was made.
