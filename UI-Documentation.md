@@ -1,13 +1,9 @@
 # WireFrames 
 
-## The documentation for our wireframes is below
-![image](https://user-images.githubusercontent.com/106334873/234288044-8984773d-6b13-4950-8b79-7c6e90b59eb2.png)
-![image](https://user-images.githubusercontent.com/106334873/234288196-d9194520-29d6-432d-8418-2bda0d165026.png)
-![image](https://user-images.githubusercontent.com/106334873/234288339-1df425f2-308c-43d4-8a65-3c79aae716d8.png)
-![image](https://user-images.githubusercontent.com/106334873/234288418-6a9cdae3-c5c1-4648-b572-9871c74ac95d.png)
-![image](https://user-images.githubusercontent.com/106334873/234288519-e5adcd50-2fae-45ad-85b9-88b379f0ffb8.png)
-![image](https://user-images.githubusercontent.com/106334873/234288587-79e3e0f9-4c44-42d9-9676-9e3796706745.png)
-![image](https://user-images.githubusercontent.com/106334873/234288766-7092a533-e23a-468c-8089-514508969406.png)
+## The documentation link for our UI documentation is below
+[User_Interface_Design_Documentation.docx](https://github.com/TimeHive-Tuks/miniproject-grad-portal-8-2023/files/11359983/User_Interface_Design_Documentation.docx)
+
+
 
 ## Wireframe designs
 Design 1:
