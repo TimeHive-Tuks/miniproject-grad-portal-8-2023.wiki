@@ -7,5 +7,7 @@ The class diagrams for our core features have been included below
 
 
 ### Notifications 
+![Notification_Class_Diagram](https://user-images.githubusercontent.com/106334873/235321437-2ccd6749-9f3f-43cc-a522-cafbca3cda5b.svg)
+
 
 ### Post
