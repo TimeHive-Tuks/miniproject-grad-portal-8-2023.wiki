@@ -13,6 +13,9 @@ Our vision regarding TimeHive was to create a social interaction platform that p
 * Angular
 * Git
 * CQRS(NestJS)
+
+## Link to our presentation
+https://www.canva.com/design/DAFhk64iMUA/76GBo46bo2AyEREsnAP0PQ/edit?utm_content=DAFhk64iMUA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 * Ionic
 * Nrwl
 
