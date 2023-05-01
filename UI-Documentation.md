@@ -1,7 +1,8 @@
 # WireFrames 
 
 ## The documentation link for our UI documentation is below
-[User_Interface_Design_Documentation.docx](https://github.com/TimeHive-Tuks/miniproject-grad-portal-8-2023/files/11359983/User_Interface_Design_Documentation.docx)
+[User_Interface_Design_Documentation.pdf](https://github.com/TimeHive-Tuks/miniproject-grad-portal-8-2023/files/11367789/User_Interface_Design_Documentation.pdf)
+
 
 
 
